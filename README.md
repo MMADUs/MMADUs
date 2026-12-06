@@ -1,6 +1,6 @@
 ### Hi there, I'm Nizwa 👋
 
-I'm currently open to professional opportunities, more about me on [my website](https://mnizwa.com).
+I'm currently open to professional opportunities, more about me on [my website](https://mnizwa.com)
 
 - I'm an AI/ML research engineer and backend engineer
 - Exploring quantum computing and quant finance out of curiosity
