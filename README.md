@@ -4,7 +4,7 @@ I'm currently open to professional opportunities, more about me on [my website](
 
 - I'm an AI/ML research engineer and backend engineer
 - My AI research focuses on embodied and multimodal systems
-- Just exploring quantum computing and quant finance for fun
+- Just exploring quantum computing and quantitative finance for fun
 - Interested in compiler, distributed systems, data structures and algorithms
 - Big fat noob at math, but I love linear algebra, statistics and probability
 
