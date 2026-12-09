@@ -6,7 +6,7 @@ I'm currently open to professional opportunities, more about me on [my website](
 - My AI research focuses on embodied and multimodal systems
 - Just exploring quantum computing and quant finance for fun
 - Interested in compiler, distributed systems, data structures and algorithms
-- Big fat noob at math, but I love linear algebra, statistics, and probability
+- Big fat noob at math, but I love linear algebra, statistics and probability
 
 ```c
 const char* i_use[] = {".ts", ".py", ".java", ".go", ".rs", ".c", ".cpp", ".cu"};
